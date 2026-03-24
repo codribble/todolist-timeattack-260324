@@ -1,36 +1,25 @@
 import React, { useState } from "react";
-import { createTodo } from "../api/todos";
 
-const TodoForm = ({ setTodos }) => {
+const TodoForm = ({ onCreate }) => {
   const [title, setTitle] = useState("");
 
   const handleChange = (e) => {
     setTitle(e.target.value);
   };
 
-  const handleAdd = async (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
 
-    if (title === "") {
+    if (title.trim() === "") {
       alert("할일을 작성해주세요");
       return;
     }
-
-    const createdTodo = await createTodo({
-      id: new Date(),
-      title,
-      completed: false,
-      createdAt: new Date().toISOString(),
-    });
-
-    setTodos((prev) => {
-      return [...prev, createdTodo];
-    });
+    onCreate(title.trim());
     setTitle("");
   };
 
   return (
-    <form onSubmit={handleAdd}>
+    <form onSubmit={handleSubmit}>
       <input type="text" value={title} onChange={handleChange} />
       <button type="submit">추가</button>
     </form>
