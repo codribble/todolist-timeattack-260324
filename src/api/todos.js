@@ -38,7 +38,7 @@ export const deleteTodo = async (id) => {
   }
   const data = await res.json();
 
-  return data;
+  return data; // get, create 말고는 return 할 필요가 있나...?
 };
 
 export const updateTodo = async (todo) => {
@@ -55,5 +55,5 @@ export const updateTodo = async (todo) => {
   }
   const data = await res.json();
 
-  return data;
+  return data; // get, create 말고는 return 할 필요가 있나...?
 };
