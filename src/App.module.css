@@ -3,6 +3,27 @@
   margin: 0 auto;
 }
 
+.todoWrap {
+  margin-top: 50px;
+}
+
+.todoWrap h2 {
+  margin-bottom: 30px;
+}
+
+.todoList li {
+  text-align: left;
+}
+.todoList li:not(:first-child) {
+  margin-top: 10px;
+}
+
+.todoActions {
+  display: flex;
+  gap: 5px;
+  margin-top: 10px;
+}
+
 .completed {
   text-decoration: line-through;
   color: #aaa;

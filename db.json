@@ -1,0 +1,41 @@
+{
+  "todos": [
+    {
+      "id": "4w_Ms61biGM",
+      "title": "할일1",
+      "completed": false,
+      "createdAt": "2026-03-24T01:43:09.425Z"
+    },
+    {
+      "id": "D-6U1y1tG1U",
+      "title": "햘일2",
+      "completed": false,
+      "createdAt": "2026-03-24T01:43:20.751Z"
+    },
+    {
+      "id": "WJL63sqfv_k",
+      "title": "완료1",
+      "completed": true,
+      "createdAt": "2026-03-24T01:43:28.108Z"
+    },
+    {
+      "id": "nLY-OEE-es0",
+      "title": "완료2",
+      "completed": true,
+      "createdAt": "2026-03-24T01:43:35.097Z"
+    },
+    {
+      "id": "AA-Vg-4YNRo",
+      "title": "완료3",
+      "completed": true,
+      "createdAt": "2026-03-24T01:43:49.025Z"
+    },
+    {
+      "id": "7fPDEgurdWI",
+      "title": "완료4",
+      "completed": true,
+      "createdAt": "2026-03-24T01:43:50.375Z"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
